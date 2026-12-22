@@ -26,6 +26,15 @@ jobs:
           printf "\n8933bad161af4178b1185d1a37fbf41ea5269c55\nd56f5fd874e89d62c566f66e899fc564a3a7e310\n24333f8a63b6825ea9c5514f83c2829b004d1fee\n" > "$SDK_ROOT/licenses/android-sdk-license"
           printf "\n84831b9409646a918e30573bab4c9c91346d8abd\n" > "$SDK_ROOT/licenses/android-sdk-preview-license"
 
+      - name: Ensure .env.example exists
+        run: |
+          if [ ! -f ".env.example" ]; then
+            touch .env.example
+          fi
+          if [ ! -f "local.properties" ]; then
+            echo "sdk.dir=${ANDROID_HOME:-/usr/local/lib/android/sdk}" > local.properties
+          fi
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
