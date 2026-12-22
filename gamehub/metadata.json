@@ -1,0 +1,6 @@
+{
+  "name": "GameHub",
+  "description": "Dark gaming dashboard with live device telemetry, app launcher, local graphics profiles, DND and DNS guidance, and a floating HUD overlay preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">GameHub</string>
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_advanced">Toggles</string>
+    <string name="nav_hud">HUD</string>
+
+    <string name="header_subtitle">Telemetry &amp; Launch Console</string>
+    <string name="status_live">LIVE</string>
+    <string name="cd_refresh_telemetry">Refresh device telemetry</string>
+    <string name="cd_add_game">Add installed app to Games list</string>
+    <string name="cd_remove_game">Remove app from Games list</string>
+    <string name="cd_launch_game">Launch app</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy_dns">Copy Private DNS hostname</string>
+    <string name="cd_hud_backdrop">Preview viewport for floating HUD and crosshair overlay</string>
+
+    <string name="telemetry_title">Device Telemetry</string>
+    <string name="telemetry_battery_temp">Battery Temp</string>
+    <string name="telemetry_memory">Available RAM</string>
+    <string name="telemetry_thermal">Thermal Status</string>
+    <string name="telemetry_low_mem">LOW MEMORY</string>
+
+    <string name="games_section_title">Games Library</string>
+    <string name="games_add_button">Add App</string>
+    <string name="games_empty_title">No games pinned yet</string>
+    <string name="games_empty_tip">Add any installed game or app from your device for quick launch alongside live thermal and RAM checks.</string>
+    <string name="games_empty_cta">Browse Installed Apps</string>
+    <string name="games_launch">Launch</string>
+    <string name="games_picker_title">Add Installed Apps</string>
+    <string name="games_picker_search">Search apps or packages…</string>
+    <string name="games_picker_only_games">Games filter</string>
+    <string name="games_picker_empty">No matching launchable apps found.</string>
+    <string name="games_launch_error">Unable to launch %1$s. It may be disabled or uninstalled.</string>
+
+    <string name="profiles_title">Graphics &amp; Profiles</string>
+    <string name="profiles_subtitle">Local preferences &amp; official Android display guidance</string>
+    <string name="profiles_active_label">ACTIVE PRESET</string>
+    <string name="profiles_honesty_note">Non-root app: presets save your preferences and thermal thresholds locally. Android does not let standard apps modify kernels, CPU clocks, or force refresh rates.</string>
+    <string name="profiles_prefs_title">Session Preferences</string>
+    <string name="profiles_guidance_title">System Display &amp; Performance Guidance</string>
+
+    <string name="advanced_title">Advanced Toggles</string>
+    <string name="advanced_subtitle">System permissions, Do Not Disturb &amp; network tips</string>
+    <string name="permissions_card_title">Permission Status</string>
+    <string name="dnd_card_title">Do Not Disturb Shortcut</string>
+    <string name="dns_card_title">DNS &amp; Network Tips</string>
+    <string name="dns_copied">Copied %1$s to clipboard</string>
+
+    <string name="hud_title">Floating HUD Preview</string>
+    <string name="hud_subtitle">Interactive layout &amp; reticle staging tool</string>
+    <string name="hud_preview_badge">UI / OVERLAY PREVIEW ONLY</string>
+    <string name="hud_preview_disclaimer">Displayed FPS and frame-time values are placeholder preview readouts. This screen does not hook, modify, or read frame data from other games.</string>
+    <string name="hud_touch_card_title">Touch-Sensitivity &amp; Ergonomics</string>
+</resources>
